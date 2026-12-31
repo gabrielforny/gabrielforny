@@ -1,63 +1,46 @@
-### Olá, eu sou o Gabriel Forny 👋
+<h1 align="center">Olá, eu sou o Gabriel Forny 👋</h1>
+<h3 align="center">Desenvolvedor Full Stack · Tech Lead Front-end · .NET · Angular · Flutter · Python/RPA</h3>
 
-- 🔭 Desenvolvedor Full-Stack com expirência em Angular, C#, RPA, Python e Wordpress
-- 🌱 Entusiasta da tecnologia.
-- 📫 Conheça alguns dos meus trabalhos já feitos: https://gabrielforny.github.io/repositorio-online/
+<p align="center">
+  <a href="https://www.linkedin.com/in/gabrielforny"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://hg2tecnologia.com.br"><img src="https://img.shields.io/badge/HG2_Tecnologia-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="HG2 Tecnologia"/></a>
+  <a href="mailto:gf097@hotmail.com"><img src="https://img.shields.io/badge/E--mail-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="E-mail"/></a>
+</p>
 
+---
 
-<div align="center">
-  <a href="https://github.com/gabrielforny">
-  <!--<img height="180em" src="https://github-readme-stats.vercel.app/api?username=gabrielforny&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true"/>  
-   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielforny&layout=compact&langs_count=7&theme=github_dark"/> -->
-    <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=gabrielforny&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/> 
-   <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=gabrielforny&theme=algolia&layout=compact&langs_count=7"/> </a>
-</div>
-  
-<div style="display: inline_block"><br>
-  <img align="center" alt="Gabriel-Angular" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/angular/angular-original.svg">
-  <img align="center" alt="Gabriel-AngularJS" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/angularjs/angularjs-original.svg">
-  <img align="center" alt="Gabriel-Ionic" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/ionic/ionic-original-wordmark.svg">
-  <img align="center" alt="Gabriel-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
-  <img align="center" alt="Gabriel-Dotnet" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/dot-net/dot-net-original-wordmark.svg">
-  <img align="center" alt="Gabriel-netcore" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/dotnetcore/dotnetcore-original.svg">
-  <img align="center" alt="Gabriel-PHP" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/php/php-original.svg">
-  <img align="center" alt="Gabriel-Java" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/java/java-original-wordmark.svg">
-  <img align="center" alt="Gabriel-Inteliji" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/intellij/intellij-original.svg">
-  <img align="center" alt="Gabriel-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Gabriel-BootStrap" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/bootstrap/bootstrap-original.svg">
-  <img align="center" alt="Gabriel-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Gabriel-Sass" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/sass/sass-original.svg">
-  <img align="center" alt="Gabriel-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Gabriel-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="Gabriel-Es" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/eslint/eslint-plain-wordmark.svg">
-  <img align="center" alt="Gabriel-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Gabriel-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Gabriel-Selenium" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/selenium/selenium-original.svg">
-</div>
-<br/>
-<div style="display: inline_block">
-   <img align="center" alt="Gabriel-Wordpress" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/wordpress/wordpress-original.svg">   
-  <img align="center" alt="Gabriel-Android-Studio" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/androidstudio/androidstudio-original.svg">         
-  <img align="center" alt="Gabriel-Aws" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg">
-  <img align="center" alt="Gabriel-Azure" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/azure/azure-original.svg"> 
-  <img align="center" alt="Gabriel-AzureDevops" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/azuredevops/azuredevops-original.svg"> 
-  <img align="center" alt="Gabriel-DbEaver" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/dbeaver/dbeaver-original.svg"> 
-  <img align="center" alt="Gabriel-mysql" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg"> 
-  <img align="center" alt="Gabriel-sqlite" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/sqlite/sqlite-original-wordmark.svg"> 
-  <img align="center" alt="Gabriel-Postman" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/postman/postman-original.svg"> 
-  <img align="center" alt="Gabriel-Figma" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/figma/figma-original.svg">
-  <img align="center" alt="Gabriel-Git" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/git/git-original.svg">
-  <img align="center" alt="Gabriel-GitHub" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/github/github-original.svg">
+### 🚀 Sobre mim
 
-</div>
-  
-  <br/>
-<div style="margin-top: 20px !important">
-    <a href="https://wa.me/5521991639889" target="_blank">
-      <img src="https://img.shields.io/badge/-WhatsApp-%23292D2C?style=for-the-badge&logo=whatsapp&logoColor=white" target="_blank">
-    </a>
-    <a href = "mailto:gfmtech21@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-    <a href="mailto:gf097@outlook.com"><img src="https://img.shields.io/badge/-Outlook-%23333?style=for-the-badge&logo=microsoft-outlook&logoColor=white" target="_blank"></a>
-    <a href="https://www.linkedin.com/in/gabriel-forny-501439132/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
-    </a> 
-</div>
+- Desenvolvedor Full Stack com **mais de 5 anos de experiência**, hoje atuando como **Tech Lead Front-end** em Angular
+- Backend com **C#, .NET Core e SQL Server**: APIs REST, integrações e sustentação de sistemas críticos
+- **Automação de processos (RPA)** com Python, Robot Framework, UiPath e Power Automate
+- Apps mobile em **Flutter**, com apps próprios publicados na **App Store** e no **Google Play**
+- Fundador da **[HG2 Tecnologia](https://hg2tecnologia.com.br)** e do **IntelMedic**, um SaaS de gestão para clínicas odontológicas
+- Uso IA no dia a dia do desenvolvimento para entregar mais rápido e com qualidade
+
+### 🛠️ Tecnologias
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,js,html,css,sass,flutter,dart,python,firebase,docker,git,github,azure&perline=8" alt="Tecnologias"/>
+</p>
+
+**Também:** SQL Server · Angular Material · Syncfusion · Robot Framework · UiPath · Power Automate · Azure DevOps · CI/CD · Clean Architecture · SOLID · Scrum/Kanban
+
+### 📱 Produtos próprios
+
+| Produto | O que é | Stack |
+|---|---|---|
+| **IntelMedic** | SaaS de gestão para clínicas odontológicas | .NET + Angular |
+| **Sensei Manager** | App de gestão para academias de artes marciais | Flutter + Firebase |
+| **Pesei** | App de hábitos saudáveis e acompanhamento de peso | Flutter |
+| **Semanada** | App de controle de gastos semanais da casa | Flutter + Firebase |
+| **Conta Rápida / MathBlitz** | Jogo de cálculo mental | Flutter |
+
+### 💼 O que eu faço
+
+- Sistemas web sob medida (.NET + Angular)
+- Apps mobile para iOS e Android (Flutter)
+- Automações e robôs RPA para eliminar trabalho manual
+- Sites e landing pages para empresas
+
+📫 **Vamos conversar?** Me chame no [LinkedIn](https://www.linkedin.com/in/gabrielforny) ou conheça a [HG2 Tecnologia](https://hg2tecnologia.com.br).
